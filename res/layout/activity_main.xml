@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SMS WAH"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <EditText
+        android:id="@+id/numberBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="نمبر لکھو"
+        android:inputType="phone"
+        android:layout_marginTop="20dp" />
+
+    <EditText
+        android:id="@+id/messageBox"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:hint="میسج لکھو"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/sim1Btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SIM 1 سے بھیجو"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/sim2Btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SIM 2 سے بھیجو"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>
